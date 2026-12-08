@@ -6,7 +6,6 @@ export const bodyParser = (req : IncomingMessage) : Promise <any> => {
         req.on("data", (chunk) => {
             body += chunk
         });
-
         req.on("end", () => {
             try {
                 if (!body.trim()) {
