@@ -4,9 +4,6 @@ import type { Type } from "../types/type";
 import { bodyParser } from "../utils/parseBody";
 import { sendResponse } from "../utils/sendResponse";
 
-
-
-
 const productController = async (req: IncomingMessage, res: ServerResponse) => {
   const url = req.url;
   const method = req.method;
